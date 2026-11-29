@@ -80,9 +80,9 @@ Minha atuação inclui validação de submissões, idempotência, transações, 
 </p>
 
 <!-- ACTIVITY:START -->
+- [avaliacaoIII_LP1](https://github.com/otaviofigueredoalves/avaliacaoIII_LP1) · último push registrado em 2026-11-29
 - [AGENDAMENTO_SALAO_SAAS](https://github.com/otaviofigueredoalves/AGENDAMENTO_SALAO_SAAS) · último push registrado em 2026-11-12
 - [etib-laravel-minicurso](https://github.com/otaviofigueredoalves/etib-laravel-minicurso) · último push registrado em 2026-11-12
-- [avaliacaoII_LP1](https://github.com/otaviofigueredoalves/avaliacaoII_LP1) · último push registrado em 2026-10-29
 <!-- ACTIVITY:END -->
 
 <sub>O painel considera repositórios públicos próprios, exclui forks e este repositório de perfil. Não representa todo o trabalho profissional, que também ocorre em repositórios privados.</sub>
